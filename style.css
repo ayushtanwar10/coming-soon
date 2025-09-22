@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=DM+Serif+Display:ital@0;1&display=swap');
+
+body {
+  margin: 0;
+  font-family: Manrope, Arial, sans-serif;
+  background: #ffe4c7 radial-gradient(circle, #fff 0 39%, #ffe4c7 100%) center/cover fixed;
+  color: #702313;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.noise-bg {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("https://www.transparenttextures.com/patterns/noise.png");
+  opacity: 0.35;
+  mix-blend-mode: soft-light;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 32px 12px 16px;
+  position: relative;
+  z-index: 2;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(227,109,25,0.08);
+  background: rgba(255,255,255,0.88);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.logo {
+  width: 128px;
+  height: 128px;
+  margin-bottom: 7px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(76,175,80, 0.08);
+  transition: filter 0.22s;
+  filter: drop-shadow(0px 0px 12px #c5fabb99);
+}
+
+.pulse {
+  animation: pulseGlow 2.4s infinite alternate;
+}
+
+@keyframes pulseGlow {
+  0% { filter: drop-shadow(0px 0px 8px #c5fabb40) }
+  100% { filter: drop-shadow(0px 0px 18px #43aa8b60) }
+}
+
+h1 {
+  text-align: center;
+  margin: 0.15em 0 0.1em 0;
+  font-size: 2.3rem;
+  font-family: 'DM Serif Display', ui-serif, serif;
+  color: #701c14;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.highlight {
+  background: linear-gradient(91deg, #ee7e37 17%, #43aa8b, #d74c1a 83%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  display: block;
+  color: #248043;
+  font-size: 1.01rem;
+  letter-spacing: .8px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+main h2 {
+  font-family: 'DM Serif Display', ui-serif, serif;
+  color: #d74c1a;
+  font-size: 1.35rem;
+  letter-spacing: .2px;
+  margin-top: 1.2em;
+  margin-bottom: 0.25em;
+}
+
+.desc {
+  font-size: 1.05rem;
+  color: #702313;
+}
+
+.countdown {
+  display: flex;
+  justify-content: space-between;
+  margin: 19px 0 12px 0;
+  gap: 10px;
+}
+.countdown div {
+  padding: 10px 0 7px 0;
+  flex: 1;
+  text-align: center;
+  background: rgba(67, 170, 139, 0.08);
+  border-radius: 14px;
+  box-shadow: 0 2px 5px #e1f7e899;
+}
+.countdown span {
+  display: block;
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #d74c1a;
+}
+.countdown label {
+  display: block;
+  color: #248043;
+  font-size: 0.91em;
+  font-family: Monospace, monospace;
+  letter-spacing: 1px;
+}
+
+#signup {
+  display: flex;
+  gap: 7px;
+  margin-top: 6px;
+}
+#signup input[type="email"] {
+  flex: 1;
+  padding: 13px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #ee7e37;
+  font-size: 1em;
+  background: #ffe4c7;
+  color: #701c14;
+  outline: none;
+  transition: box-shadow .18s;
+}
+#signup input:focus {
+  box-shadow: 0 0 0 2.5px #43aa8bc7;
+}
+#signup button {
+  background: linear-gradient(91deg, #ee7e37 13%, #43aa8b 110%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.05em;
+  border: none;
+  padding: 12px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 3px 8px #39b68343;
+  transition: background .12s, filter .16s;
+}
+#signup button:hover { filter: brightness(1.07) saturate(1.17); }
+
+.privacy {
+  font-size: 0.93em;
+  color: #888;
+  margin-top: 8px;
+}
+
+.extras {
+  margin-top: 23px;
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.extras h3 { font-size: 1rem; color: #d74c1a; margin-bottom: 7px; }
+.socials a {
+  margin-right: 7px;
+  background: #43aa8b22;
+  color: #43aa8b;
+  border-radius: 6px;
+  padding: 4px 12px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.01em;
+  transition: background .12s, color .12s;
+}
+.socials a:hover {
+  background: #43aa8b;
+  color: #fff;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 0.98em;
+  color: #98672a;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+footer .links a {
+  color: #d74c1a;
+  text-decoration: none;
+  margin-right: 7px;
+}
+
+.confetti-container {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  z-index: 50;
+}
+@media (max-width:670px){
+  .container{max-width: 98vw;}
+  .countdown div{font-size:1em;}
+  .logo{width:90px;height:90px;}
+}
